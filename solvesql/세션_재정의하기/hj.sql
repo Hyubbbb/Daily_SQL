@@ -6,7 +6,8 @@ WITH previous_time AS (
             ORDER BY event_timestamp_kst
         ) AS previous_timestamp
     FROM ga
-    WHERE user_pseudo_id = 'S3WDQCqLpK'
+    WHERE 1=1
+        AND user_pseudo_id = 'S3WDQCqLpK'
 ),
 session_event AS (
     SELECT
