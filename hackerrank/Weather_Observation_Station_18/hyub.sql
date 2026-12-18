@@ -1,4 +1,4 @@
-WITH p1_p2 AS(
+WITH p1_p2 AS (
     SELECT
         MIN(lat_n) AS a,
         MIN(long_w) AS b,
@@ -7,5 +7,5 @@ WITH p1_p2 AS(
     FROM station
 )
 SELECT
-    ROUND((c-a) + (d-b), 4) AS manhattan_distance
+    ROUND((c - a) + (d - b), 4) AS manhattan_distance
 FROM p1_p2
